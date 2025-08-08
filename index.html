@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FlexFit Gym</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="gym.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <h1 class="logo">FlexFit</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#plans">Plans</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="main-section" data-aos="fade-up">
+    <h2>Train Like a Pro</h2>
+    <p>Modern workouts. Real results.</p>
+    <a href="#plans" class="btn">Get Started</a>
+  </section>
+
+  <section id="about" class="info-section" data-aos="fade-left">
+    <h2>Who We Are</h2>
+    <p>At FlexFit, we combine science and sweat to bring you real results. From elite coaching to smart nutrition tips.</p>
+  </section>
+
+  <section id="plans" class="plans" data-aos="fade-up">
+    <h2>Choose Your Plan</h2>
+    <div class="plan-cards">
+      <div class="plan" data-aos="zoom-in">
+        <h3>Basic</h3>
+        <p>$29/month</p>
+        <ul>
+          <li>Gym Access</li>
+          <li>1 Class/Week</li>
+        </ul>
+        <a href="file:///C:/Users/acc/Desktop/graduated_project/join1.html" class="btn">Join</a>
+      </div>
+      <div class="plan" data-aos="zoom-in" data-aos-delay="200">
+        <h3>Pro</h3>
+        <p>$59/month</p>
+        <ul>
+          <li>Gym + All Classes</li>
+          <li>Personal Trainer</li>
+        </ul>
+        <a href="file:///C:/Users/acc/Desktop/graduated_project/join2.html" class="btn">Join</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="info-section" data-aos="fade-right">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Name">
+      <input type="email" placeholder="Email">
+      <textarea placeholder="Message"></textarea>
+      <button type="submit" class="btn" onclick="alert('welcome to felxFit')">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p class="footer">&copy; 2025 FlexFit. All rights reserved.</p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>
